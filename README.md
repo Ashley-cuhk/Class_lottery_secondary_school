@@ -1,2 +1,2 @@
 # Class_lottery_secondary_school
-帮助中学老师在课堂上进行点名的代码仓库
+帮助老师在课堂上进行点名的代码仓库
